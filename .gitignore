@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+venv/
+full_book.pdf.pdf
+*.pdf.pdf
