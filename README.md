@@ -15,3 +15,27 @@
 1. Установите зависимости:
    ```bash
    pip install -r requirements.txt
+
+   ollama pull qwen2.5:3b
+
+   streamlit run app.py
+
+   psych_project/
+├── data/
+│   ├── source.pdf
+│   ├── glossary.json
+│   └── notes/
+├── tools.py
+├── test_tools.py
+├── agents.py
+├── multi_agent_core.py
+├── app.py
+├── test_questions.json
+├── requirements.txt
+└── README.md
+
+
+После того как вставишь и нажмешь **Commit changes** (и подтвердишь во втором окне), обнови страницу репозитория (F5). Всё должно отобразиться красиво.
+
+
+   
